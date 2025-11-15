@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Creator Hub</string>
+    <string name="app_description">Seu hub de entretenimento com filmes e jogos</string>
+    <string name="watch_now">Assistir Agora</string>
+    <string name="play_game">Jogar</string>
+    <string name="open_link">Abrir</string>
+    <string name="no_content">Nenhum conteúdo disponível</string>
+    <string name="loading">Carregando...</string>
+    <string name="error">Erro ao carregar conteúdo</string>
+    <string name="my_movies">Meus Filmes</string>
+    <string name="my_games">Meus Jogos</string>
+    <string name="all_content">Todo Conteúdo</string>
+    <string name="duration">Duração:</string>
+    <string name="back">Voltar</string>
+</resources>

@@ -1,0 +1,64 @@
+═══════════════════════════════════════════════════════════════
+  GUIA RÁPIDO - INNO SETUP
+═══════════════════════════════════════════════════════════════
+
+📋 ANTES DE COMEÇAR:
+───────────────────────────────────────────────────────────────
+1. ✅ Compile o launcher primeiro:
+   PowerShell: cd launcher-pc
+   PowerShell: .\compilar.ps1
+   
+2. ✅ Verifique se existe:
+   launcher-pc\bin\Release\net8.0-windows\CreatorHubLauncher.exe
+
+
+🎯 PASSO A PASSO NO INNO SETUP:
+───────────────────────────────────────────────────────────────
+
+PASSO 1: Abrir o Inno Setup Compiler
+   • Abra o programa "Inno Setup Compiler"
+   • (NÃO é o "Inno Setup", mas o "Compiler")
+
+
+PASSO 2: Abrir o Script
+   • Menu: File → Open
+   • Navegue até: Creator_hub\launcher-pc\
+   • Selecione: setup.iss
+   • Clique: Abrir
+
+
+PASSO 3: Compilar
+   • Menu: Build → Compile
+   • OU pressione: F9
+   • Aguarde a compilação...
+
+
+PASSO 4: Pronto!
+   • Se aparecer "Compile [setup] succeeded" = SUCESSO! ✅
+   • O instalador estará em:
+     launcher-pc\installer\CreatorHubLauncher-Setup.exe
+
+
+═══════════════════════════════════════════════════════════════
+  ⚠️ SE DER ERRO:
+═══════════════════════════════════════════════════════════════
+
+❌ "Source file not found"
+   → Compile o launcher primeiro (PASSO 1 acima)
+
+❌ "Icon file not found"  
+   → Ignore, o ícone é opcional
+
+❌ "Invalid path"
+   → Verifique se compilou o launcher em Release
+
+
+═══════════════════════════════════════════════════════════════
+  💡 DICA:
+═══════════════════════════════════════════════════════════════
+
+Sempre compile o launcher ANTES de criar o instalador!
+
+═══════════════════════════════════════════════════════════════
+
+

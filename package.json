@@ -1,0 +1,15 @@
+{
+  "name": "creator-hub-server",
+  "version": "1.0.0",
+  "description": "Servidor local para testar o Creator Hub",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "server": "node server.js"
+  },
+  "keywords": ["server", "local", "creator-hub"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
+

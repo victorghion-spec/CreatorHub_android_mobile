@@ -1,0 +1,8 @@
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\CreatorHubLauncher.exe
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\CreatorHubLauncher.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\CreatorHubLauncher.deps.json
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\CreatorHubLauncher.runtimeconfig.json
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\CreatorHubLauncher.pdb
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\Newtonsoft.Json.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\System.Management.dll
+C:\Users\victo\OneDrive\Área de Trabalho\Creator_hub\launcher-pc\bin\Release\net8.0-windows\runtimes\win\lib\net8.0\System.Management.dll
